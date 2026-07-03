@@ -80,6 +80,46 @@ GET http://localhost:6767/animals
 
 ####################################################################  ORDERS
 
+### Get das Orders
 GET http://localhost:6767/orders
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoiYWRtaW5AcGV0c2hvcC5jb20iLCJpYXQiOjE3ODI5MzAyNTMsImV4cCI6MTc4Mjk0MTA1M30.xUnED9tcJVAIBY51L4C6ymF_JKZ5s2fnNJ_hIBISTfo
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoiYWRtaW5AcGV0c2hvcC5jb20iLCJpYXQiOjE3ODMxMTAwMjYsImV4cCI6MTc4MzEyMDgyNn0._uZrXV3meQyjqxgpX5uGKnO9-QUGNTqwuOR6faqxTIM
 
+### Get das Orders
+POST http://localhost:6767/orders
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoiYWRtaW5AcGV0c2hvcC5jb20iLCJpYXQiOjE3ODMxMTAwMjYsImV4cCI6MTc4MzEyMDgyNn0._uZrXV3meQyjqxgpX5uGKnO9-QUGNTqwuOR6faqxTIM
+Content-Type: application/json
+
+{
+    "userId": 1,
+    "customerEmail": "string@gmail.com",
+    "items": [{
+    "productId": 1,
+    "label": "item.label",
+    "price": 1,
+    "image": "item.image",
+    "quantity": 1,
+    "categoria": "item.categoria",
+    "animal": "item.animal",
+    }],
+    "total": 120,
+    "isDelivery": true
+}
+
+### Get das Orders
+PUT http://localhost:6767/orders
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoiYWRtaW5AcGV0c2hvcC5jb20iLCJpYXQiOjE3ODMxMTAwMjYsImV4cCI6MTc4MzEyMDgyNn0._uZrXV3meQyjqxgpX5uGKnO9-QUGNTqwuOR6faqxTIM
+Content-Type: application/json
+
+{
+    "id":1,
+    "status":"PROCESSANDO"
+}
+
+### Get das Orders
+DELETE http://localhost:6767/orders
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoiYWRtaW5AcGV0c2hvcC5jb20iLCJpYXQiOjE3ODMxMTAwMjYsImV4cCI6MTc4MzEyMDgyNn0._uZrXV3meQyjqxgpX5uGKnO9-QUGNTqwuOR6faqxTIM
+Content-Type: application/json
+
+{
+    "id":1
+}
